@@ -52,7 +52,7 @@ public class UniversityRegistrationCourseSystem {
         System.out.println("Total number of registration requests: " + registrationlist.size());
 
         // Check whether a specific course exists in the list.
-        System.out.println("Registration list contains course \"Student 8 -> STIWK3014\": "+ registrationlist.contains("Student 8 -> STIWK3014"));
+        System.out.println("Does STIWK3014 exist? "+ registrationlist.contains("Student 8 -> STIWK3014"));
 
         // Retrieve and display the registration record at index position 10.
         System.out.println("Registration record at index position 10: "+registrationlist.get(10));
@@ -95,9 +95,9 @@ public class UniversityRegistrationCourseSystem {
         System.out.println("Retrieve course registered by student STU025: "+ studentRegistration.get("STU025"));
 
         // Update the course of a student.
-        studentRegistration.replace("STU025","STIWK3014");
-        System.out.println("Update course of student STU025 to STIWK3014: "+ studentRegistration.get("STU025"));
-
+        String oldCourse = studentRegistration.replace("STU025", "STIWK3014");
+        System.out.println("Previous course: " + oldCourse);
+        System.out.println("Updated course: " + studentRegistration.get("STU025"));
         // Check whether a student ID exists.
         System.out.println("Does STU040 exists?: "+studentRegistration.containsKey("STU040"));
 
