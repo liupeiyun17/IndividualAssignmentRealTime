@@ -146,7 +146,6 @@ public class UniversityRegistrationCourseSystem {
                     .filter(c -> c.equals(course))
                     .count();
             courseCounts.put(course, total);
-
             System.out.println(course + ": " + total + " students");
         }
 
@@ -169,7 +168,7 @@ public class UniversityRegistrationCourseSystem {
                         + " processing "+e.getKey()
                 ));
     }
-    }
+}
 
 
 
