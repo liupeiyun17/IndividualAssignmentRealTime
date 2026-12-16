@@ -160,7 +160,6 @@ public class UniversityRegistrationCourseSystem {
                     .ifPresent(e -> System.out.println(
                             e.getKey() + " : " + e.getValue() + " students"));
 
-
             // Display thread names used during processing.
         System.out.println("\nThread Names Used During Processing: ");
         studentRegistration.entrySet()
